@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ali Imran 👋
+
+### Solutions Architect | Software Engineer | AI & Automation Enthusiast
+
+I enjoy designing and building scalable software systems,
+backend services, and automation solutions.
+
+With experience spanning iOS development, backend engineering,
+cloud infrastructure, and AI-powered automation, I enjoy
+solving complex engineering problems and turning ideas into
+practical solutions.
 
 <!--
 **aliimran/aliimran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
