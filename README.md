@@ -54,6 +54,16 @@ A developer-focused platform covering software engineering, programming, emergin
 
 A collection of practical, browser-based developer utilities designed to simplify everyday development tasks.
 
+#### Inkout - Browser Extension
+
+A browser extension for masking sensitive information before sharing your screen, recording demos, or capturing screenshots.
+- [Chrome Web Store](https://chrome.google.com/webstore/detail/ckcjakgnjkiakkllafdaepijbepeiokc)
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hhggffphlomlpjibjeachhmaljafgbik)
+
+#### [Messi vs Ronaldo](https://messivsronaldo.lol)
+
+An interactive football statistics comparison platform exploring the careers and rivalry of Lionel Messi and Cristiano Ronaldo. Features include career statistics, head-to-head comparisons, yearly performance, records, interactive quizzes, and a mini-game.
+
 ---
 
 ### Currently Exploring
