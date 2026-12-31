@@ -54,6 +54,10 @@ A developer-focused platform covering software engineering, programming, emergin
 
 A collection of practical, browser-based developer utilities designed to simplify everyday development tasks.
 
+#### [PDF Package](https://pdfpackage.com)
+
+Free PDF tools that run entirely in your browser: merge, split, compress, convert, protect and more. Your files never leave your device.
+
 #### Inkout - Browser Extension
 
 A browser extension for masking sensitive information before sharing your screen, recording demos, or capturing screenshots.
