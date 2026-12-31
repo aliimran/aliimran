@@ -64,6 +64,11 @@ A browser extension for masking sensitive information before sharing your screen
 - [Chrome Web Store](https://chrome.google.com/webstore/detail/ckcjakgnjkiakkllafdaepijbepeiokc)
 - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hhggffphlomlpjibjeachhmaljafgbik)
 
+#### Coil: Firefly Garden (Browser Extension)
+
+A cozy snake game for Chrome where touching your own tail is how you win: circle the fireflies, close the loop, and catch everything inside.
+- [Chrome Web Store](https://chrome.google.com/webstore/detail/dpimfmgmkhlkdeaagcbjjopkkikcjkjn)
+
 #### [Messi vs Ronaldo](https://messivsronaldo.lol)
 
 An interactive football statistics comparison platform exploring the careers and rivalry of Lionel Messi and Cristiano Ronaldo. Features include career statistics, head-to-head comparisons, yearly performance, records, interactive quizzes, and a mini-game.
